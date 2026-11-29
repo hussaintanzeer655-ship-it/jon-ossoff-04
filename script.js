@@ -1,0 +1,1 @@
+(function(){const b=document.getElementById('toggle');b&&b.addEventListener('click',()=>document.body.classList.toggle('theme-dark'));})();
