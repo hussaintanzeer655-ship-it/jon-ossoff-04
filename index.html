@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset=UTF-8>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <title>Jon Ossoff - Volunteer</title>
+</head>
+<body class='theme-light'>
+  <header class='site-header'>
+    <div class='brand'>Jon Ossoff</div>
+    <button id='toggle' class='theme-btn'>Dark</button>
+  </header>
+  <section class='hero'>
+    <h1>Volunteer Sign-Up</h1>
+    <p>Join the effort to help communities thrive.</p>
+  </section>
+  <section class='card' id='sign'>
+    <h2>Sign Up</h2>
+    <form onsubmit='return false'>
+      <label>Name<input type='text' required></label>
+      <label>Email<input type='email' required></label>
+      <label>Area of Interest<select required><option>Field Organizing</option><option>Fundraising</option><option>Communications</option></select></label>
+      <button type='submit'>Submit</button>
+    </form>
+    <p id='status' aria-live='polite' style='color:green;min-height:1.2em'></p>
+  </section>
+  <footer class='footer'>© 2026 Jon Ossoff</footer>
+  <script>document.getElementById('toggle').addEventListener('click',()=>{document.body.classList.toggle('theme-dark')});
+  const s=document.getElementById('status');
+  document.querySelector('form').addEventListener('submit',e=>{e.preventDefault();s.textContent='Thanks for joining!';});</script>
+</body>
+</html>
